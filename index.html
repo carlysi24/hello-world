@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<script 
+src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<canvas id="myChart"></canvas>
+
+</div>
+
+<script>
+	const ctx=document.getElementById('myChart');
+	new Chart(ctx,{
+	 type:'bar',
+	 data:{
+	  labels:[
+	  		'Column A',
+			'Column B',
+			'Column C',
+			'Column D'
+			],
+	 datasets:[{
+	   label:'Test Data',
+	   data:[5,16,25,47],
+	   backgroundColor:[
+	      '#CEDC00',
+	      '#6CC24A',
+	      '#005A43',
+	      '#5A5C5B',
+	      ]
+	}]
+},
+	options:{
+	  responsive:true,
+	  plugins:{
+	   legend:{
+	    display:true
+	    },
+	   title:{
+	    display:false,
+	    text:"Graph 1",
+	    font:{
+			size:50
+	    }
+	    }
+	    },
+	   scales:{
+		x:{
+		  ticks:{
+			font:{
+				size:35
+					}
+					}
+					},
+		y:{
+		  ticks:{
+		   display:false,
+	        }
+		   }
+		   }
+		   }
+});
+</script>
+
+
+
+
+
+
+</html>
